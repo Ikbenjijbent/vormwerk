@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f4f0" />
+    <title>Formwork — Architectural Studio</title>
+    <script type="module" crossorigin src="/assets/index-D_BCoyuZ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-LHLYCiNN.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Formwork home">
+          <span class="brand-mark">F</span>
+          <span>formwork<span class="brand-light"> / studio</span></span>
+        </a>
+        <div class="project-name">
+          <span class="status-dot"></span>
+          <span>Modern Studio</span>
+          <span class="project-divider">/</span>
+          <span class="muted">Concept design</span>
+        </div>
+        <div class="top-actions">
+          <span class="save-state"><span class="save-check">●</span> Local prototype</span>
+          <button class="button button-dark" id="print-button" type="button">Print sheets <span aria-hidden="true">↗</span></button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="sidebar">
+          <div class="sidebar-heading">
+            <span class="eyebrow">PROJECT</span>
+            <button class="icon-button" type="button" aria-label="Project menu">···</button>
+          </div>
+          <div class="project-card">
+            <div class="project-thumbnail" aria-hidden="true">
+              <span class="thumbnail-roof"></span>
+              <span class="thumbnail-house"></span>
+              <span class="thumbnail-window one"></span>
+              <span class="thumbnail-window two"></span>
+            </div>
+            <div class="project-card-copy">
+              <strong>Modern Studio</strong>
+              <span>Detached · 1 storey</span>
+            </div>
+          </div>
+
+          <div class="nav-group">
+            <span class="eyebrow">DESIGN</span>
+            <button class="nav-item active" type="button" data-view="model">
+              <span class="nav-icon">◇</span> Model <span class="nav-count">01</span>
+            </button>
+            <button class="nav-item" type="button" data-view="sheets">
+              <span class="nav-icon">▤</span> Drawing sheets <span class="nav-count">02</span>
+            </button>
+          </div>
+
+          <div class="sidebar-bottom">
+            <div class="model-source">
+              <span class="source-icon">M</span>
+              <div><strong>Concept model</strong><span>Parametric · metres</span></div>
+              <span class="source-status" title="Up to date">●</span>
+            </div>
+            <div class="user-card">
+              <div class="avatar">A</div>
+              <div><strong>Architect</strong><span>Personal workspace</span></div>
+              <span class="user-menu">⌄</span>
+            </div>
+          </div>
+        </aside>
+
+        <section class="main-panel">
+          <nav class="mobile-tabs" aria-label="Design views">
+            <button class="mobile-tab active" type="button" data-view="model">Model</button>
+            <button class="mobile-tab" type="button" data-view="sheets">Drawing sheets</button>
+          </nav>
+          <div class="view-header">
+            <div>
+              <div class="breadcrumb">Modern Studio <span>/</span> <strong id="active-breadcrumb">Model</strong></div>
+              <h1 id="page-title">Model</h1>
+              <p id="page-subtitle">A building approximation based on the exterior and floor-plan references.</p>
+            </div>
+            <div class="view-actions" id="model-actions">
+              <button class="button button-quiet" id="fit-button" type="button"><span>⤢</span> Fit model</button>
+              <button class="button button-quiet" id="reset-button" type="button">Reset view</button>
+            </div>
+            <div class="view-actions" id="sheet-actions" hidden>
+              <span class="sheet-scale">A3 · NTS</span>
+              <button class="button button-dark" id="sheet-print-button" type="button">Print / Save PDF <span aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+
+          <section class="model-view" id="model-view" aria-label="3D building model">
+            <div class="viewport-toolbar">
+              <div class="view-switcher">
+                <button class="view-chip active" type="button"><span>◈</span> 3D View</button>
+                <span class="toolbar-separator"></span>
+                <span class="view-chip-label">Orbit to explore</span>
+              </div>
+              <div class="viewport-tools">
+                <button class="wall-board-toggle" id="wall-board-toggle" type="button" aria-pressed="true" aria-label="Hide horizontal exterior siding">▤ <span>Cladding on</span></button>
+                <button class="roof-toggle" id="roof-toggle" type="button" aria-pressed="true" aria-label="Hide roof finish to inspect roof framing">▰ <span>Roof on</span></button>
+                <button class="cutaway-toggle" id="cutaway-toggle" type="button" aria-pressed="false" aria-label="Show interior cutaway"><span>Interior off</span></button>
+                <span class="units-chip">METRIC <i></i> M</span>
+                <button class="round-tool" id="zoom-in" type="button" aria-label="Zoom in">+</button>
+                <button class="round-tool" id="zoom-out" type="button" aria-label="Zoom out">−</button>
+              </div>
+            </div>
+            <div id="model-canvas" class="model-canvas"></div>
+            <div class="canvas-caption"><span class="caption-dot"></span> Image-based concept <span class="caption-separator">·</span> <span id="model-dimensions">11.0 × 4.4 m · 2.8–3.3 m wall height · 7° shed roof</span></div>
+            <div class="orientation-cube" aria-hidden="true">
+              <span class="cube-top">T</span><span class="cube-front">S</span><span class="cube-side">E</span>
+            </div>
+          </section>
+
+          <section class="sheets-view" id="sheets-view" hidden aria-label="Drawing sheets">
+            <div class="sheet-toolbar">
+              <div><span class="sheet-indicator"></span><strong>A-101</strong><span class="toolbar-divider">/</span><span>General arrangement</span></div>
+              <span>NTS <span class="toolbar-divider">·</span> A3 landscape</span>
+            </div>
+            <div id="sheet-canvas" class="sheet-canvas"></div>
+          </section>
+
+          <section class="properties-panel" id="properties-panel">
+            <div class="properties-heading">
+              <div><span class="eyebrow">MODEL PARAMETERS</span><h2>Building envelope</h2></div>
+              <span class="live-badge"><i></i> Live model</span>
+            </div>
+            <div class="parameter-grid">
+              <label class="parameter-field">
+                <span>Overall length <small>X</small></span>
+                <span class="input-wrap"><input id="width-input" type="number" min="10.5" max="30" step="0.1" value="11" /><em>m</em></span>
+              </label>
+              <label class="parameter-field">
+                <span>Overall width <small>Y</small></span>
+                <span class="input-wrap"><input id="depth-input" type="number" min="4.1" max="24" step="0.1" value="4.4" /><em>m</em></span>
+              </label>
+              <label class="parameter-field">
+                <span>Wall height at low side <small>Z</small></span>
+                <span class="input-wrap"><input id="height-input" type="number" min="2.4" max="6" step="0.1" value="2.75" /><em>m</em></span>
+              </label>
+              <div class="parameter-note"><span class="note-icon">↗</span><span>Room partitions and fixed kitchen/bathroom fixtures are approximated from the plan. Loose furniture is omitted.</span></div>
+            </div>
+          </section>
+
+          <footer class="workspace-footer">
+            <span>FORMWORK <span class="footer-divider">/</span> EARLY DESIGN</span>
+            <span>Concept study · dimensions in metres</span>
+          </footer>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
