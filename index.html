@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#f5f4f0" />
     <title>Formwork — Architectural Studio</title>
     <meta name="google-site-verification" content="ZDtUBh56OsJePFMMF9MZtb19tRvh1-upjpVQIrCSEsk" />
-    <script type="module" crossorigin src="./assets/index-D_BCoyuZ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-LHLYCiNN.css">
+    <script type="module" crossorigin src="./assets/index-DPIIDBeV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DUqnAYTs.css">
   </head>
   <body>
     <div id="app">
@@ -109,7 +109,7 @@
               </div>
             </div>
             <div id="model-canvas" class="model-canvas"></div>
-            <div class="canvas-caption"><span class="caption-dot"></span> Image-based concept <span class="caption-separator">·</span> <span id="model-dimensions">11.0 × 4.4 m · 2.8–3.3 m wall height · 7° shed roof</span></div>
+            <div class="canvas-caption"><span class="caption-dot"></span> Image-based concept <span class="caption-separator">·</span> <span id="model-dimensions">11.0 × 4.5 m · 2.8–3.3 m wall height · 7° shed roof</span></div>
             <div class="orientation-cube" aria-hidden="true">
               <span class="cube-top">T</span><span class="cube-front">S</span><span class="cube-side">E</span>
             </div>
@@ -131,17 +131,40 @@
             <div class="parameter-grid">
               <label class="parameter-field">
                 <span>Overall length <small>X</small></span>
-                <span class="input-wrap"><input id="width-input" type="number" min="10.5" max="30" step="0.1" value="11" /><em>m</em></span>
+                <span class="input-wrap"><input id="width-input" type="number" min="10" max="15" step="1" value="11" /><em>m</em></span>
+                <input id="width-slider" class="parameter-range" type="range" min="10" max="15" step="1" value="11" aria-label="Building length in metres" />
+                <span class="range-endpoints" aria-hidden="true"><span>10 m</span><span>15 m</span></span>
               </label>
               <label class="parameter-field">
                 <span>Overall width <small>Y</small></span>
-                <span class="input-wrap"><input id="depth-input" type="number" min="4.1" max="24" step="0.1" value="4.4" /><em>m</em></span>
+                <span class="input-wrap"><input id="depth-input" type="number" min="4" max="8" step="0.5" value="4.5" /><em>m</em></span>
+                <input id="depth-slider" class="parameter-range" type="range" min="4" max="8" step="0.5" value="4.5" aria-label="Building width in metres" />
+                <span class="range-endpoints" aria-hidden="true"><span>4 m</span><span>8 m</span></span>
               </label>
               <label class="parameter-field">
                 <span>Wall height at low side <small>Z</small></span>
                 <span class="input-wrap"><input id="height-input" type="number" min="2.4" max="6" step="0.1" value="2.75" /><em>m</em></span>
               </label>
+              <section class="cost-summary" aria-live="polite" aria-label="Estimated building cost">
+                <div class="cost-summary-heading"><span>ESTIMATED PRICE</span><small>BASE BUILD</small></div>
+                <strong id="estimated-cost">€70,670.48</strong>
+                <span id="cost-volume">110.0 m³ model volume</span>
+                <small id="cost-adjustment">Base estimate at 10 × 4 × 2.75 m; cladding excluded.</small>
+              </section>
               <div class="parameter-note"><span class="note-icon">↗</span><span>Room partitions and fixed kitchen/bathroom fixtures are approximated from the plan. Loose furniture is omitted.</span></div>
+            </div>
+            <div class="cladding-selector">
+              <div class="cladding-heading">
+                <label for="cladding-input">Exterior panel type</label>
+                <output id="cladding-value" for="cladding-input">Mammut aluminium · horizontal</output>
+              </div>
+              <input id="cladding-input" type="range" min="0" max="3" step="1" value="0" aria-label="Exterior panel type" aria-valuetext="Mammut aluminium, horizontal" />
+              <div class="cladding-options" aria-hidden="true">
+                <span>Mammut H</span>
+                <span>Mammut V</span>
+                <span>Fibo Trespo</span>
+                <span>Wood shingle</span>
+              </div>
             </div>
           </section>
 
