@@ -6,174 +6,166 @@
     <meta name="theme-color" content="#f5f4f0" />
     <title>Formwork — Architectural Studio</title>
     <meta name="google-site-verification" content="ZDtUBh56OsJePFMMF9MZtb19tRvh1-upjpVQIrCSEsk" />
-    <script type="module" crossorigin src="./assets/index-CMFYGPme.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BrquNmn5.css">
+    <script type="module" crossorigin src="./assets/index-DnjEPR4g.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CGz-IRQW.css">
   </head>
   <body>
     <div id="app">
       <header class="topbar">
-        <a class="brand" href="#" aria-label="Formwork studio, Arcabo sandbox home">
+        <a class="brand" href="#" data-i18n-aria-label="brandHome">
           <span class="brand-mark">F</span>
           <span>formwork<span class="brand-light"> / studio</span> <span class="brand-sandbox">arcabo sandbox</span></span>
         </a>
         <div class="project-name">
           <span class="status-dot"></span>
-          <span>Modern Studio</span>
+          <span>Chalet Floor Study</span>
           <span class="project-divider">/</span>
-          <span class="muted">Concept design</span>
+          <span class="muted" data-i18n="conceptDesign">Concept design</span>
         </div>
         <div class="top-actions">
-          <span class="save-state"><span class="save-check">●</span> Local prototype</span>
-          <button class="button button-dark" id="print-button" type="button">Print sheets <span aria-hidden="true">↗</span></button>
+          <select class="view-chip language-select" data-language-select data-i18n-aria-label="language">
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="nl">Nederlands</option>
+            <option value="it-CH">Italiano (Svizzera)</option>
+          </select>
+          <button class="view-chip theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+            <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark mode</span>
+          </button>
+          <span class="save-state"><span class="save-check">●</span> <span data-i18n="localPrototype">Local prototype</span></span>
+          <button class="button button-dark" id="print-button" type="button"><span data-i18n="printSheets">Print sheets</span> <span aria-hidden="true">↗</span></button>
         </div>
       </header>
 
       <main class="workspace">
         <aside class="sidebar">
           <div class="sidebar-heading">
-            <span class="eyebrow">PROJECT</span>
-            <button class="icon-button" type="button" aria-label="Project menu">···</button>
+            <span class="eyebrow" data-i18n="project">PROJECT</span>
+            <button class="icon-button" type="button" data-i18n-aria-label="projectMenu">···</button>
           </div>
           <div class="project-card">
             <div class="project-thumbnail" aria-hidden="true">
-              <span class="thumbnail-roof"></span>
-              <span class="thumbnail-house"></span>
-              <span class="thumbnail-window one"></span>
-              <span class="thumbnail-window two"></span>
+              <span class="thumbnail-floor"></span>
             </div>
             <div class="project-card-copy">
-              <strong>Modern Studio</strong>
-              <span>Detached · 1 storey</span>
+              <strong>Chalet Floor Study</strong>
+              <span data-i18n="twoMirroredFloorCassettes">Two mirrored floor cassettes</span>
             </div>
           </div>
 
           <div class="nav-group">
-            <span class="eyebrow">DESIGN</span>
+            <span class="eyebrow" data-i18n="design">DESIGN</span>
             <button class="nav-item active" type="button" data-view="model">
-              <span class="nav-icon">◇</span> Model <span class="nav-count">01</span>
+              <span class="nav-icon">◇</span> <span data-i18n="model">Model</span> <span class="nav-count">01</span>
             </button>
             <button class="nav-item" type="button" data-view="sheets">
-              <span class="nav-icon">▤</span> Drawing sheets <span class="nav-count">02</span>
+              <span class="nav-icon">▤</span> <span data-i18n="drawingSheets">Drawing sheets</span> <span class="nav-count">02</span>
             </button>
           </div>
 
           <div class="sidebar-bottom">
             <div class="model-source">
-              <span class="source-icon">M</span>
-              <div><strong>Concept model</strong><span>Parametric · metres</span></div>
-              <span class="source-status" title="Up to date">●</span>
+            <span class="source-icon">F</span>
+            <div><strong data-i18n="floorCassette">Floor cassette</strong><span data-i18n="parametricMetres">Parametric · metres</span></div>
+            <span class="source-status" data-i18n-title="upToDate">●</span>
             </div>
             <div class="user-card">
               <div class="avatar">A</div>
-              <div><strong>Architect</strong><span>Personal workspace</span></div>
+              <div><strong data-i18n="architect">Architect</strong><span data-i18n="personalWorkspace">Personal workspace</span></div>
               <span class="user-menu">⌄</span>
             </div>
           </div>
         </aside>
 
         <section class="main-panel">
-          <nav class="mobile-tabs" aria-label="Design views">
-            <button class="mobile-tab active" type="button" data-view="model">Model</button>
-            <button class="mobile-tab" type="button" data-view="sheets">Drawing sheets</button>
+          <nav class="mobile-tabs" data-i18n-aria-label="ariaDesignViews">
+            <button class="mobile-tab active" type="button" data-view="model" data-i18n="model">Model</button>
+            <button class="mobile-tab" type="button" data-view="sheets" data-i18n="drawingSheets">Drawing sheets</button>
           </nav>
           <div class="view-header">
             <div>
-              <div class="breadcrumb">Modern Studio <span>/</span> <strong id="active-breadcrumb">Model</strong></div>
-              <h1 id="page-title">Model</h1>
-              <p id="page-subtitle">A building approximation based on the exterior and floor-plan references.</p>
+              <div class="breadcrumb">Chalet Floor Study <span>/</span> <strong id="active-breadcrumb">Model</strong></div>
+              <h1 id="page-title" data-i18n="model">Model</h1>
+              <p id="page-subtitle" data-i18n="modelSubtitle">Two mirrored floor cassettes with joists and plywood.</p>
             </div>
             <div class="view-actions" id="model-actions">
-              <button class="button button-quiet" id="fit-button" type="button"><span>⤢</span> Fit model</button>
-              <button class="button button-quiet" id="reset-button" type="button">Reset view</button>
+              <button class="button button-quiet" id="fit-button" type="button"><span>⤢</span> <span data-i18n="fitModel">Fit model</span></button>
+              <button class="button button-quiet" id="reset-button" type="button" data-i18n="resetView">Reset view</button>
             </div>
             <div class="view-actions" id="sheet-actions" hidden>
-              <span class="sheet-scale">A3 · NTS</span>
-              <button class="button button-dark" id="sheet-print-button" type="button">Print / Save PDF <span aria-hidden="true">↗</span></button>
+              <span class="sheet-scale"><span data-i18n="a3Landscape">A3 landscape</span> · <span data-i18n="nts">NTS</span></span>
+              <button class="button button-dark" id="sheet-print-button" type="button"><span data-i18n="printSavePdf">Print / Save PDF</span> <span aria-hidden="true">↗</span></button>
             </div>
           </div>
 
-          <section class="model-view" id="model-view" aria-label="3D building model">
+          <section class="model-view" id="model-view" data-i18n-aria-label="aria3dModel">
             <div class="viewport-toolbar">
               <div class="view-switcher">
-                <button class="view-chip active" type="button"><span>◈</span> 3D View</button>
+                <button class="view-chip active" type="button"><span>◈</span> <span data-i18n="threeDView">3D View</span></button>
                 <span class="toolbar-separator"></span>
-                <span class="view-chip-label">Orbit to explore</span>
+                <span class="view-chip-label" data-i18n="orbitToExplore">Orbit to explore</span>
               </div>
               <div class="viewport-tools">
-                <button class="wall-board-toggle" id="wall-board-toggle" type="button" aria-pressed="true" aria-label="Hide horizontal exterior siding">▤ <span>Cladding on</span></button>
-                <button class="roof-toggle" id="roof-toggle" type="button" aria-pressed="true" aria-label="Hide roof finish to inspect roof framing">▰ <span>Roof on</span></button>
-                <button class="cutaway-toggle" id="cutaway-toggle" type="button" aria-pressed="false" aria-label="Show interior cutaway"><span>Interior off</span></button>
-                <span class="units-chip">METRIC <i></i> M</span>
-                <button class="round-tool" id="zoom-in" type="button" aria-label="Zoom in">+</button>
-                <button class="round-tool" id="zoom-out" type="button" aria-label="Zoom out">−</button>
+                <select class="view-chip language-select" data-language-select data-i18n-aria-label="language">
+                  <option value="en">English</option>
+                  <option value="de">Deutsch</option>
+                  <option value="nl">Nederlands</option>
+                  <option value="it-CH">Italiano (Svizzera)</option>
+                </select>
+                <button class="view-chip theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+                  <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark mode</span>
+                </button>
+                <button class="view-chip expand-model" id="expand-model" type="button" aria-pressed="false">Expand 3D</button>
+                <button class="view-chip spacemouse-connect" id="spacemouse-connect" type="button" aria-pressed="false">Connect 3D mouse</button>
+                <span class="spacemouse-status" id="spacemouse-status" role="status" aria-live="polite">WebHID ready</span>
+                <button class="view-chip plywood-toggle" id="plywood-toggle" type="button" aria-pressed="true">Plywood: On</button>
+                <span class="units-chip"><span data-i18n="metric">METRIC</span><i></i><span data-i18n="metersAbbreviation">M</span></span>
+                <button class="round-tool" id="zoom-in" type="button" data-i18n-aria-label="zoomIn">+</button>
+                <button class="round-tool" id="zoom-out" type="button" data-i18n-aria-label="zoomOut">−</button>
               </div>
             </div>
             <div id="model-canvas" class="model-canvas"></div>
-            <div class="canvas-caption"><span class="caption-dot"></span> Image-based concept <span class="caption-separator">·</span> <span id="model-dimensions">11.0 × 4.5 m · 2.8–3.3 m wall height · 7° shed roof</span></div>
+            <div class="canvas-caption"><span class="caption-dot"></span> <span data-i18n="floorAssembly">Floor assembly</span> <span class="caption-separator">·</span> <span id="model-dimensions"></span></div>
             <div class="orientation-cube" aria-hidden="true">
               <span class="cube-top">T</span><span class="cube-front">S</span><span class="cube-side">E</span>
             </div>
           </section>
 
-          <section class="sheets-view" id="sheets-view" hidden aria-label="Drawing sheets">
+          <section class="sheets-view" id="sheets-view" hidden data-i18n-aria-label="ariaDrawingSheets">
             <div class="sheet-toolbar">
-              <div><span class="sheet-indicator"></span><strong>A-101</strong><span class="toolbar-divider">/</span><span>General arrangement</span></div>
-              <span>NTS <span class="toolbar-divider">·</span> A3 landscape</span>
+              <div><span class="sheet-indicator"></span><strong>A-101</strong><span class="toolbar-divider">/</span><span data-i18n="chaletFloorPlan">Chalet floor plan</span></div>
+              <span><span data-i18n="nts">NTS</span> <span class="toolbar-divider">·</span> <span data-i18n="a3Landscape">A3 landscape</span></span>
             </div>
             <div id="sheet-canvas" class="sheet-canvas"></div>
           </section>
 
           <section class="properties-panel" id="properties-panel">
             <div class="properties-heading">
-              <div><span class="eyebrow">MODEL PARAMETERS</span><h2>Building envelope</h2></div>
-              <span class="live-badge"><i></i> Live model</span>
+              <div><span class="eyebrow" data-i18n="modelParameters">MODEL PARAMETERS</span><h2 data-i18n="floorDimensions">Floor dimensions</h2></div>
+              <span class="live-badge"><i></i> <span data-i18n="liveModel">Live model</span></span>
             </div>
             <div class="parameter-grid">
               <label class="parameter-field">
-                <span>Overall length <small>X</small></span>
-                <span class="input-wrap"><input id="width-input" type="number" min="10" max="15" step="1" value="11" /><em>m</em></span>
-                <input id="width-slider" class="parameter-range" type="range" min="10" max="15" step="1" value="11" aria-label="Building length in metres" />
+                <span><span data-i18n="overallLength">Overall length</span> <small>X</small></span>
+                <span class="input-wrap"><input id="width-input" type="number" min="10" max="15" step="1" value="10" /><em>m</em></span>
+                <input id="width-slider" class="parameter-range" type="range" min="10" max="15" step="1" value="10" data-i18n-aria-label="lengthSlider" />
                 <span class="range-endpoints" aria-hidden="true"><span>10 m</span><span>15 m</span></span>
               </label>
               <label class="parameter-field">
-                <span>Overall width <small>Y</small></span>
+                <span><span data-i18n="overallFloorWidth">Overall floor width</span> <small>Z</small></span>
                 <span class="input-wrap"><input id="depth-input" type="number" min="4" max="8" step="0.5" value="4.5" /><em>m</em></span>
-                <input id="depth-slider" class="parameter-range" type="range" min="4" max="8" step="0.5" value="4.5" aria-label="Building width in metres" />
+                <input id="depth-slider" class="parameter-range" type="range" min="4" max="8" step="0.5" value="4.5" data-i18n-aria-label="widthSlider" />
                 <span class="range-endpoints" aria-hidden="true"><span>4 m</span><span>8 m</span></span>
               </label>
-              <label class="parameter-field">
-                <span>Wall height at low side <small>Z</small></span>
-                <span class="input-wrap"><input id="height-input" type="number" min="2.4" max="6" step="0.1" value="2.75" /><em>m</em></span>
-              </label>
-              <section class="cost-summary" aria-live="polite" aria-label="Estimated building cost">
-                <div class="cost-summary-heading"><span>ESTIMATED PRICE</span><small>BASE BUILD</small></div>
-                <strong id="estimated-cost">€70,670.48</strong>
-                <span id="cost-volume">110.0 m³ model volume</span>
-                <small id="cost-adjustment">Base estimate at 10 × 4 × 2.75 m; cladding excluded.</small>
-              </section>
-              <div class="parameter-note"><span class="note-icon">↗</span><span>Room partitions and fixed kitchen/bathroom fixtures are approximated from the plan. Loose furniture is omitted.</span></div>
-            </div>
-            <div class="cladding-selector">
-              <div class="cladding-heading">
-                <label for="cladding-input">Exterior panel type</label>
-                <output id="cladding-value" for="cladding-input">Mammut aluminium · horizontal</output>
-              </div>
-              <input id="cladding-input" type="range" min="0" max="3" step="1" value="0" aria-label="Exterior panel type" aria-valuetext="Mammut aluminium, horizontal" />
-              <div class="cladding-options" aria-hidden="true">
-                <span>Mammut H</span>
-                <span>Mammut V</span>
-                <span>Fibo Trespo</span>
-                <span>Wood shingle</span>
-              </div>
             </div>
           </section>
 
           <footer class="workspace-footer">
-            <span>FORMWORK <span class="footer-divider">/</span> EARLY DESIGN</span>
-            <span>Concept study · dimensions in metres</span>
+            <span>FORMWORK <span class="footer-divider">/</span> <span data-i18n="earlyDesign">EARLY DESIGN</span></span>
+            <span data-i18n="conceptFooter">Concept study · dimensions in metres</span>
           </footer>
         </section>
       </main>
-    </div>
+    </div>
   </body>
 </html>
