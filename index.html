@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#f5f4f0" />
     <title>Formwork — Architectural Studio</title>
     <meta name="google-site-verification" content="ZDtUBh56OsJePFMMF9MZtb19tRvh1-upjpVQIrCSEsk" />
-    <script type="module" crossorigin src="./assets/index-DnjEPR4g.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CGz-IRQW.css">
+    <script type="module" crossorigin src="./assets/index-fTryrDQp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BdVIIqRT.css">
   </head>
   <body>
     <div id="app">
@@ -115,6 +115,12 @@
                 <button class="view-chip theme-toggle" type="button" data-theme-toggle aria-pressed="false">
                   <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">Dark mode</span>
                 </button>
+                <button class="view-chip ifc-import-button" id="import-ifc-button" type="button" data-i18n="importIfc" data-i18n-aria-label="importIfc">Import IFC</button>
+                <input id="ifc-file-input" type="file" accept=".ifc" hidden data-i18n-aria-label="importIfc" />
+                <button class="view-chip ifc-remove-button" id="remove-ifc-button" type="button" data-i18n="removeImportedIfc" hidden>Remove imported IFC</button>
+                <span class="spacemouse-status ifc-import-status" id="ifc-import-status" role="status" aria-live="polite"></span>
+                <button class="view-chip" id="export-ifc-button" type="button" data-i18n="exportIfc" data-i18n-aria-label="exportIfc">Export IFC</button>
+                <span class="spacemouse-status ifc-export-status" id="ifc-export-status" role="status" aria-live="polite"></span>
                 <button class="view-chip expand-model" id="expand-model" type="button" aria-pressed="false">Expand 3D</button>
                 <button class="view-chip spacemouse-connect" id="spacemouse-connect" type="button" aria-pressed="false">Connect 3D mouse</button>
                 <span class="spacemouse-status" id="spacemouse-status" role="status" aria-live="polite">WebHID ready</span>
@@ -125,6 +131,12 @@
               </div>
             </div>
             <div id="model-canvas" class="model-canvas"></div>
+            <div class="north-compass" id="north-compass" role="img" data-i18n-aria-label="northIndicator" data-i18n-title="northIndicator">
+              <svg viewBox="0 0 44 44" aria-hidden="true">
+                <circle class="north-compass-ring" cx="22" cy="22" r="20.5"></circle>
+                <path class="north-compass-pointer" id="north-compass-pointer" d="M22 4L6.41 31H37.59Z"></path>
+              </svg>
+            </div>
             <div class="canvas-caption"><span class="caption-dot"></span> <span data-i18n="floorAssembly">Floor assembly</span> <span class="caption-separator">·</span> <span id="model-dimensions"></span></div>
             <div class="orientation-cube" aria-hidden="true">
               <span class="cube-top">T</span><span class="cube-front">S</span><span class="cube-side">E</span>
@@ -166,6 +178,6 @@
           </footer>
         </section>
       </main>
-    </div>
+    </div>
   </body>
 </html>
